@@ -7,6 +7,6 @@
 - [x] Enemies
 - [x] Line based collision
 - [x] Camera/Viewport
-- [] Menus
-- [] Transitions
-- [] Events
+- [ ] Menus
+- [ ] Transitions
+- [ ] Events
