@@ -1,4 +1,12 @@
-Welcome to the HTML5-Vector-Game wiki!
+# Game Play Elements Checklist
+### Practice before the big game
 
-- [x] This is a checklist
-- [ ] This is not checked
+- [x] Procedurally generated maps
+- [x] Sounds / Music
+- [x] Various approaches to lighting
+- [x] Enemies
+- [x] Line based collision
+- [x] Camera/Viewport
+- [] Menus
+- [] Transitions
+- [] Events
