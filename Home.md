@@ -10,3 +10,12 @@
 - [ ] Menus
 - [ ] Transitions
 - [ ] Events
+
+
+# Game Development Plan
+
+## Programming
+
+## Artwork
+
+## Sound Design
